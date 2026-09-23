@@ -1,0 +1,3 @@
+# ws-codium is only a local workspace folder — projects under work/ are separate git repos
+work/*
+!.gitignore
